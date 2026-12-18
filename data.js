@@ -18,7 +18,7 @@ window.SITE_DATA = (function () {
   const projects = [
     {
       slug: "lufit", index: "01", name: "Lufit", kind: "Own brand · D2C streetwear",
-      role: "Marketing & E-commerce Manager / Co-founder", period: "Nov 2025 – Present", url: "https://lufit.in",
+      role: "Marketing & E-commerce Manager / Growth Marketer", period: "Nov 2025 – Present", url: "https://lufit.in",
       description: "Building an Indian D2C streetwear brand from concept to execution — brand identity, product design, content and marketing.",
       cover: IMG + "age-the-page-instagram-post.jpg", accent: "#F2A93B",
       milestone: { label: "LufitFashion — Flipkart Gold Seller", detail: "Certificate valid September 2026 – November 2026.", image: IMG + "flipkart-gold-seller-certificate.jpg" },
@@ -43,10 +43,10 @@ window.SITE_DATA = (function () {
     },
     {
       slug: "kivokora", index: "02", name: "Kivokora", kind: "Own business · Agency",
-      role: "Co-founder / Growth & Performance Marketing", period: "Ongoing", url: "https://kivokora.com",
+      role: "Performance Marketer", period: "Ongoing", url: "https://kivokora.com",
       description: "Building a marketing agency focused on helping businesses grow through performance marketing, social media and digital experiences.",
       accent: "#FF713D", glyph: "K",
-      highlights: [{ v: "Agency", l: "Co-founded" }, { v: "Performance", l: "Core service" }, { v: "Live", l: "kivokora.com" }],
+      highlights: [{ v: "Agency", l: "Performance Marketer" }, { v: "Performance", l: "Core service" }, { v: "Live", l: "kivokora.com" }],
       scope: ["Agency identity", "Website", "Social media work", "Client acquisition", "Service positioning", "Creative production", "Performance marketing", "Business development"],
       sections: [
         { t: "The idea", b: "Kivokora is a marketing agency built around one belief: growth comes from connecting creative, media and the business behind it. The agency offers performance marketing, social media and digital experiences for growing businesses." },
@@ -90,14 +90,14 @@ window.SITE_DATA = (function () {
     },
     {
       slug: "irl-amigo", index: "05", name: "IRL Amigo", kind: "Own project · Web3 community",
-      role: "Founder", period: "2023 – 2024",
+      role: "Growth Marketer", period: "2023 – 2024",
       description: "Exploring Web3 entrepreneurship through community building, educational initiatives and offline engagement.",
       accent: "#3DD6A0", glyph: "IRL",
       highlights: [{ v: "IRL", l: "Offline Web3 community" }, { v: "Algorand", l: "& Octaloop partners" }, { v: "Colleges", l: "Onboarding events" }],
       scope: ["Community building", "Educational sessions", "Panel discussions", "College onboarding", "Algorand & Octaloop"],
       sections: [
         { t: "The project", b: "IRL Amigo (UniteWithCrypto) built one of India's early IRL Web3 communities through educational sessions and panel discussions — taking Web3 off the timeline and into rooms full of students." },
-        { t: "What I did", l: ["Founded and ran the community.", "Hosted educational sessions and panel discussions.", "Organised college onboarding events in partnership with Algorand and Octaloop."] }
+        { t: "What I did", l: ["Drove growth and engagement for the community.", "Hosted educational sessions and panel discussions.", "Organised college onboarding events in partnership with Algorand and Octaloop."] }
       ],
       gallery: [],
       tools: ["Telegram", "Twitter / X", "Canva", "Instagram"]
@@ -120,11 +120,11 @@ window.SITE_DATA = (function () {
   ];
 
   const experience = [
-    { company: "Kivokora", title: "Co-founder / Growth & Performance Marketing", period: "Ongoing", project: "kivokora", points: ["Agency building & client acquisition", "Performance & social media marketing", "Creative strategy & business development"] },
+    { company: "Kivokora", title: "Performance Marketer", period: "Ongoing", project: "kivokora", points: ["Agency building & client acquisition", "Performance & social media marketing", "Creative strategy & business development"] },
     { company: "Lufit (lufit.in)", title: "Marketing and Ecom Manager", period: "Nov 2025 – Present", current: true, project: "lufit", points: ["Built an Indian D2C streetwear brand from concept to execution — identity, product design, content and marketing, largely solo.", "Designed product creatives, ads and promotional campaigns across Instagram, Shopify and marketplaces.", "Executed Meta advertising campaigns and managed ongoing performance optimisation.", "Managed SEO and keyword ranking strategy on Flipkart; earned Gold Seller tier.", "Generated first organic and paid orders through content-led growth with zero external team."] },
     { company: "CryptoCruize (@cryptocruizeHQ)", title: "Social Media & Content Head", period: "Sep 2024 – Nov 2025", project: "cryptocruize", points: ["Grew Twitter/X from 0 to 3,000+ followers organically — zero paid promotion across 14 months.", "Led a team of writers producing 8–9 blockchain, fintech and crypto articles daily.", "Designed all visual content: breaking news graphics, viral memes and thread covers.", "Wrote high-performing threads using contest-winning hooks and narrative structure."] },
     { company: "CoinDCX — Maxis Program", title: "Official Content Creator", period: "Apr 2024 – Dec 2024", points: ["Selected as an official creator for CoinDCX's BharatForWeb3 national campaign.", "Produced educational, trend-driven crypto content for a mass audience."] },
-    { company: "IRL Amigo", title: "Founder", period: "2023 – 2024", project: "irl-amigo", points: ["Built one of India's early IRL Web3 communities through educational sessions and panel discussions.", "Organised college onboarding events in partnership with Algorand and Octaloop."] },
+    { company: "IRL Amigo", title: "Growth Marketer", period: "2023 – 2024", project: "irl-amigo", points: ["Built one of India's early IRL Web3 communities through educational sessions and panel discussions.", "Organised college onboarding events in partnership with Algorand and Octaloop."] },
     { company: "Desi Crypto", title: "Senior Marketing Executive", period: "2021 – 2023", points: ["Ran guerrilla marketing campaigns across Reddit, Twitter and Telegram during the bull cycle.", "Collaborated with blockchain clients including Chromia, Fetch.ai and APYSwap on growth campaigns."] }
   ];
 
